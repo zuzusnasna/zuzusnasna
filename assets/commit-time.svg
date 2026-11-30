@@ -4,7 +4,7 @@
 <rect width="100%" height="100%" rx="18" fill="url(#bg)"/>
 <text x="34" y="43" fill="#f5f6f2" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="700">COMMIT TIME DISTRIBUTION</text>
 <text x="35" y="70" fill="#c7d1c1" font-family="Segoe UI,Arial,sans-serif" font-size="13">Owned public repositories · timestamps shown in Korea Standard Time (KST)</text>
-<text x="886" y="43" text-anchor="end" fill="#c0cbbc" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700">1,589 commits sampled</text>
+<text x="886" y="43" text-anchor="end" fill="#c0cbbc" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700">1,564 commits sampled</text>
 <line x1="70" y1="295.0" x2="870" y2="295.0" stroke="#39473b" stroke-width="1"/>
 <line x1="70" y1="200.0" x2="870" y2="200.0" stroke="#39473b" stroke-width="1"/>
 <line x1="70" y1="105.0" x2="870" y2="105.0" stroke="#39473b" stroke-width="1"/>
@@ -28,20 +28,20 @@
 <rect x="408.3" y="262.3" width="22" height="32.7" rx="5" fill="url(#bar)"/>
 <text x="419.3" y="254.3" text-anchor="middle" fill="#e2e8de" font-family="Segoe UI,Arial,sans-serif" font-size="10">52</text>
 <text x="419.3" y="318" text-anchor="middle" fill="#c7d1c1" font-family="Segoe UI,Arial,sans-serif" font-size="11">10</text>
-<rect x="442.1" y="203.8" width="22" height="91.2" rx="5" fill="url(#bar)"/>
-<text x="453.1" y="195.8" text-anchor="middle" fill="#e2e8de" font-family="Segoe UI,Arial,sans-serif" font-size="10">145</text>
-<rect x="475.9" y="191.8" width="22" height="103.2" rx="5" fill="url(#bar)"/>
-<text x="486.9" y="183.8" text-anchor="middle" fill="#e2e8de" font-family="Segoe UI,Arial,sans-serif" font-size="10">164</text>
+<rect x="442.1" y="206.3" width="22" height="88.7" rx="5" fill="url(#bar)"/>
+<text x="453.1" y="198.3" text-anchor="middle" fill="#e2e8de" font-family="Segoe UI,Arial,sans-serif" font-size="10">141</text>
+<rect x="475.9" y="193.7" width="22" height="101.3" rx="5" fill="url(#bar)"/>
+<text x="486.9" y="185.7" text-anchor="middle" fill="#e2e8de" font-family="Segoe UI,Arial,sans-serif" font-size="10">161</text>
 <text x="486.9" y="318" text-anchor="middle" fill="#c7d1c1" font-family="Segoe UI,Arial,sans-serif" font-size="11">12</text>
-<rect x="509.7" y="223.3" width="22" height="71.7" rx="5" fill="url(#bar)"/>
-<text x="520.7" y="215.3" text-anchor="middle" fill="#e2e8de" font-family="Segoe UI,Arial,sans-serif" font-size="10">114</text>
-<rect x="543.6" y="178.6" width="22" height="116.4" rx="5" fill="url(#bar)"/>
-<text x="554.6" y="170.6" text-anchor="middle" fill="#e2e8de" font-family="Segoe UI,Arial,sans-serif" font-size="10">185</text>
+<rect x="509.7" y="225.8" width="22" height="69.2" rx="5" fill="url(#bar)"/>
+<text x="520.7" y="217.8" text-anchor="middle" fill="#e2e8de" font-family="Segoe UI,Arial,sans-serif" font-size="10">110</text>
+<rect x="543.6" y="186.8" width="22" height="108.2" rx="5" fill="url(#bar)"/>
+<text x="554.6" y="178.8" text-anchor="middle" fill="#e2e8de" font-family="Segoe UI,Arial,sans-serif" font-size="10">172</text>
 <text x="554.6" y="318" text-anchor="middle" fill="#c7d1c1" font-family="Segoe UI,Arial,sans-serif" font-size="11">14</text>
 <rect x="577.4" y="149.0" width="22" height="146.0" rx="5" fill="url(#bar)"/>
 <text x="588.4" y="141.0" text-anchor="middle" fill="#e2e8de" font-family="Segoe UI,Arial,sans-serif" font-size="10">232</text>
-<rect x="611.2" y="127.6" width="22" height="167.4" rx="5" fill="url(#bar)"/>
-<text x="622.2" y="119.6" text-anchor="middle" fill="#e2e8de" font-family="Segoe UI,Arial,sans-serif" font-size="10">266</text>
+<rect x="611.2" y="128.3" width="22" height="166.7" rx="5" fill="url(#bar)"/>
+<text x="622.2" y="120.3" text-anchor="middle" fill="#e2e8de" font-family="Segoe UI,Arial,sans-serif" font-size="10">265</text>
 <text x="622.2" y="318" text-anchor="middle" fill="#c7d1c1" font-family="Segoe UI,Arial,sans-serif" font-size="11">16</text>
 <rect x="645.0" y="105.0" width="22" height="190.0" rx="5" fill="url(#bar)"/>
 <text x="656.0" y="100.0" text-anchor="middle" fill="#e2e8de" font-family="Segoe UI,Arial,sans-serif" font-size="10">302</text>
