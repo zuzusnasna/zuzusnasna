@@ -23,15 +23,15 @@
 <text x="317.8" y="286.4" text-anchor="middle" fill="#e2e8de" font-family="Segoe UI,Arial,sans-serif" font-size="10">1</text>
 <rect x="340.6" y="295.0" width="22" height="3.0" rx="5" fill="url(#bar)"/>
 <text x="351.6" y="318" text-anchor="middle" fill="#c7d1c1" font-family="Segoe UI,Arial,sans-serif" font-size="11">08</text>
-<rect x="374.4" y="274.2" width="22" height="20.8" rx="5" fill="url(#bar)"/>
-<text x="385.4" y="266.2" text-anchor="middle" fill="#e2e8de" font-family="Segoe UI,Arial,sans-serif" font-size="10">33</text>
-<rect x="408.3" y="262.3" width="22" height="32.7" rx="5" fill="url(#bar)"/>
-<text x="419.3" y="254.3" text-anchor="middle" fill="#e2e8de" font-family="Segoe UI,Arial,sans-serif" font-size="10">52</text>
+<rect x="374.4" y="273.0" width="22" height="22.0" rx="5" fill="url(#bar)"/>
+<text x="385.4" y="265.0" text-anchor="middle" fill="#e2e8de" font-family="Segoe UI,Arial,sans-serif" font-size="10">35</text>
+<rect x="408.3" y="261.7" width="22" height="33.3" rx="5" fill="url(#bar)"/>
+<text x="419.3" y="253.7" text-anchor="middle" fill="#e2e8de" font-family="Segoe UI,Arial,sans-serif" font-size="10">53</text>
 <text x="419.3" y="318" text-anchor="middle" fill="#c7d1c1" font-family="Segoe UI,Arial,sans-serif" font-size="11">10</text>
-<rect x="442.1" y="206.3" width="22" height="88.7" rx="5" fill="url(#bar)"/>
-<text x="453.1" y="198.3" text-anchor="middle" fill="#e2e8de" font-family="Segoe UI,Arial,sans-serif" font-size="10">141</text>
-<rect x="475.9" y="193.7" width="22" height="101.3" rx="5" fill="url(#bar)"/>
-<text x="486.9" y="185.7" text-anchor="middle" fill="#e2e8de" font-family="Segoe UI,Arial,sans-serif" font-size="10">161</text>
+<rect x="442.1" y="206.9" width="22" height="88.1" rx="5" fill="url(#bar)"/>
+<text x="453.1" y="198.9" text-anchor="middle" fill="#e2e8de" font-family="Segoe UI,Arial,sans-serif" font-size="10">140</text>
+<rect x="475.9" y="195.0" width="22" height="100.0" rx="5" fill="url(#bar)"/>
+<text x="486.9" y="187.0" text-anchor="middle" fill="#e2e8de" font-family="Segoe UI,Arial,sans-serif" font-size="10">159</text>
 <text x="486.9" y="318" text-anchor="middle" fill="#c7d1c1" font-family="Segoe UI,Arial,sans-serif" font-size="11">12</text>
 <rect x="509.7" y="225.8" width="22" height="69.2" rx="5" fill="url(#bar)"/>
 <text x="520.7" y="217.8" text-anchor="middle" fill="#e2e8de" font-family="Segoe UI,Arial,sans-serif" font-size="10">110</text>
