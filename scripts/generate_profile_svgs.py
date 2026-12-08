@@ -1,9 +1,11 @@
 """Generate the animated profile header in light and dark variants.
 
 Run: python scripts/generate_profile_svgs.py
-Writes header and divider SVGs in light and dark variants (transparent background, no frame).
+Writes header, divider and tech stack SVGs in light and dark variants (transparent background, no frame).
 """
+import base64
 from pathlib import Path
+from xml.sax.saxutils import escape
 
 ASSETS = Path(__file__).resolve().parent.parent / "assets"
 
@@ -67,10 +69,68 @@ def divider(c):
 """
 
 
+ICONS = Path(__file__).resolve().parent / "icons"
+STACK = [
+    ("BACKEND", [("java", "Java"), ("spring", "Spring Boot"), ("springsecurity", "Security"), ("kafka", "Kafka"), ("flyway", "Flyway")],
+     "Spring MVC · Spring Data JPA · MyBatis · JDBC · OAuth 2.0 · JWT · WebSocket · STOMP"),
+    ("DATABASE", [("mysql", "MySQL"), ("postgresql", "PostgreSQL"), ("oracle", "Oracle"), ("redis", "Redis")], None),
+    ("FRONTEND", [("react", "React"), ("typescript", "TypeScript"), ("javascript", "JavaScript"), ("vitejs", "Vite")], None),
+    ("DEPLOY & TEST", [("linux", "Linux"), ("docker", "Docker"), ("nginx", "Nginx"), ("githubactions", "Actions"),
+                       ("aws", "AWS"), ("k6", "k6"), ("junit", "JUnit 5"), ("playwright", "Playwright")], "RunPod"),
+    ("ML & MOBILE", [("android", "Android"), ("kotlin", "Kotlin"), ("tensorflow", "TF Lite"), ("python", "Python"),
+                     ("onnx", "ONNX"), ("mediapipe", "MediaPipe")], None),
+]
+
+
+def icon_uri(key, theme):
+    path = ICONS / f"{key}-{theme}.svg"
+    if not path.exists():
+        path = ICONS / f"{key}.svg"
+    return "data:image/svg+xml;base64," + base64.b64encode(path.read_bytes()).decode("ascii")
+
+
+def stack(c, theme):
+    label_x, icon_x, step, size = 0, 190, 86, 34
+    parts, y, n = [], 6, 0
+    for r, (label, items, extra) in enumerate(STACK):
+        parts.append(
+            f'<text class="f" style="animation-delay:{r * .1:.2f}s" x="{label_x}" y="{y + 22}" fill="{c["accent"]}" '
+            f'font-family="{MONO}" font-size="12" font-weight="700" letter-spacing="2">{escape(label)}</text>'
+        )
+        for i, (key, name) in enumerate(items):
+            cx = icon_x + i * step + size / 2
+            d = .1 + r * .1 + i * .04
+            parts.append(
+                f'<g class="f" style="animation-delay:{d:.2f}s">'
+                f'<image href="{icon_uri(key, theme)}" x="{cx - size / 2}" y="{y}" width="{size}" height="{size}" preserveAspectRatio="xMidYMid meet"/>'
+                f'<text x="{cx}" y="{y + size + 18}" text-anchor="middle" fill="{c["sub"]}" font-size="12">{escape(name)}</text></g>'
+            )
+            n += 1
+        y += size + 30
+        if extra:
+            parts.append(
+                f'<text class="f" style="animation-delay:{.3 + r * .1:.2f}s" x="{icon_x}" y="{y + 16}" fill="{c["muted"]}" font-size="12.5">{escape(extra)}</text>'
+            )
+            y += 30
+        if r < len(STACK) - 1:
+            parts.append(f'<path d="M{label_x} {y + 6} H900" stroke="{c["soft"]}" stroke-opacity=".7"/>')
+        y += 26
+    height = y - 10
+    body = "\n".join(parts)
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="900" height="{height}" viewBox="0 0 900 {height}" role="img" aria-label="Tech Stack">
+<style>{STYLE}</style>
+<g font-family="{SANS}">
+{body}
+</g>
+</svg>
+"""
+
+
 def main():
     for name, colors in THEMES.items():
         (ASSETS / f"header-{name}.svg").write_text(header(colors), encoding="utf-8")
         (ASSETS / f"divider-{name}.svg").write_text(divider(colors), encoding="utf-8")
+        (ASSETS / f"stack-{name}.svg").write_text(stack(colors, name), encoding="utf-8")
 
 
 if __name__ == "__main__":
