@@ -171,19 +171,6 @@
 
 ---
 
-## 💡 What I Focus On
-
-| Area | Experience |
-|---|---|
-| **Concurrency** | 좌석 선점 과정의 중복 요청 방지와 잠금 범위 개선 |
-| **Caching** | Redis Sorted Set과 버전 검증을 활용한 대기순번 조회 |
-| **Reliable Processing** | Transactional Outbox와 재시도 기반 이벤트 처리 |
-| **API & Security** | REST API 설계, 인증·인가, 서버 측 요청 검증 |
-| **Performance** | 테스트와 부하 측정을 통한 병목 확인 및 개선 |
-| **Deployment** | Docker, AWS, Nginx, GitHub Actions 활용 |
-
----
-
 <div align="center">
 
 ### 꾸준히 배우고, 원인을 분석하고, 더 나은 구조를 고민합니다.
