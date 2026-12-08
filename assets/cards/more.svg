@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="330" viewBox="0 0 580 330" role="img" aria-label="Portfolio">
+<style>
+.f{opacity:0;animation:rise .8s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+.shine{animation:shine 5s ease-in-out infinite}
+@keyframes shine{0%{transform:translateY(-120px)}60%,100%{transform:translateY(420px)}}
+.nudge{animation:nudge 1.6s ease-in-out infinite}@keyframes nudge{0%,100%{transform:none}50%{transform:translateX(4px)}}</style>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#151a17"/><stop offset="1" stop-color="#273129"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#657861"/><stop offset="1" stop-color="#c8d6bb"/></linearGradient>
+  <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e4eedb" stop-opacity="0"/><stop offset=".5" stop-color="#e4eedb" stop-opacity=".9"/><stop offset="1" stop-color="#e4eedb" stop-opacity="0"/></linearGradient>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M 28 0 L 0 0 0 28" fill="none" stroke="#d6e0d2" stroke-opacity=".06"/></pattern>
+  
+</defs>
+<g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Segoe UI',sans-serif">
+<rect width="580" height="330" rx="20" fill="url(#bg)"/><rect width="580" height="330" rx="20" fill="url(#grid)"/><rect x=".5" y=".5" width="579" height="329" rx="19.5" fill="none" stroke="#39473b"/><clipPath id="bar"><rect x="0" y="24" width="4" height="282" rx="2"/></clipPath><g clip-path="url(#bar)"><rect x="0" y="24" width="4" height="282" fill="#657861"/><rect class="shine" x="0" y="0" width="4" height="110" fill="url(#beam)"/></g>
+<g class="f" style="animation-delay:.1s"><text x="34" y="54" fill="#afc19f" font-family="'JetBrains Mono',Consolas,'SFMono-Regular',monospace" font-size="13" font-weight="700">++</text>
+<text x="64" y="54" fill="#8f9b8b" font-family="'JetBrains Mono',Consolas,'SFMono-Regular',monospace" font-size="11" letter-spacing="1.6">PORTFOLIO</text></g>
+<text class="f" style="animation-delay:.18s" x="34" y="96" fill="#f5f6f2" font-size="30" font-weight="800">더 자세한 이야기는</text>
+<text class="f" style="animation-delay:.24s" x="34" y="124" fill="#c7d1c1" font-size="14.5">포트폴리오 사이트에서 프로젝트마다 깊게 다룹니다</text>
+<g class="f" style="animation-delay:0.30s"><text x="34" y="158" fill="#c7d1c1" font-size="14"><tspan fill="#afc19f">→ </tspan>프로젝트별 문제 → 해결 → 측정 기록</text></g>
+<g class="f" style="animation-delay:0.40s"><text x="34" y="186" fill="#c7d1c1" font-size="14"><tspan fill="#afc19f">→ </tspan>아키텍처 다이어그램과 데이터 흐름</text></g>
+<g class="f" style="animation-delay:0.50s"><text x="34" y="214" fill="#c7d1c1" font-size="14"><tspan fill="#afc19f">→ </tspan>측정 조건과 한계까지 함께 정리</text></g>
+<g class="f" style="animation-delay:.7s"><rect x="34" y="256" width="226" height="42" rx="21" fill="url(#accent)"/>
+<text x="147" y="282" text-anchor="middle" fill="#111512" font-size="14" font-weight="800">포트폴리오 보러 가기 <tspan class="nudge">→</tspan></text></g>
+
+</g>
+</svg>
