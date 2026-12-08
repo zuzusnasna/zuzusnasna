@@ -100,6 +100,25 @@
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <h3>🤖 pAIr</h3>
+      <p>AI에게 무엇을 맡기고 어떻게 확인했는지를 재는 AI 활용 역량 진단 플랫폼 (4인 팀, 2026.11 ~ 2026.12)</p>
+      <p><strong>담당: 기업 실전 시험과 카메라 감독</strong></p>
+      <ul>
+        <li>회차·초대·입장, 서버 시각 기준 동시 시작과 마감 자동 제출</li>
+        <li>브라우저 이탈 감지와 웹캠·휴대폰 사진을 GPU 추론 서버로 분석하는 감독</li>
+        <li>GPU 1장으로 20명 동시 감독: 사진 47,994장 중 유실 0, 경고 지연 p95 0.10초</li>
+        <li>RunPod 추론 서버 켜기·끄기 자동화, 증거 사진 보관과 자동 파기</li>
+      </ul>
+      <p>
+        <a href="https://github.com/zuzusnasna/pAIr-docs">Docs →</a> ·
+        <a href="https://github.com/zuzusnasna/pAIr-back">Backend →</a> ·
+        <a href="https://github.com/zuzusnasna/pAIr-front">Frontend →</a> ·
+        <a href="https://github.com/zuzusnasna/pAIr-vision">Vision →</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🎟️ SmartTicketing</h3>
       <p>선호 영화관·좌석 기반 스마트 예매와 취소표 자동 선점 서비스</p>
