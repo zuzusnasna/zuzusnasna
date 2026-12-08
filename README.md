@@ -166,13 +166,6 @@
       <p><a href="https://github.com/zuzusnasna/SwingFit">Repository →</a></p>
     </td>
   </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>🎮 GameHub</h3>
-      <p>Java Servlet과 Oracle 기반 게임 커뮤니티. 회원·게시글·댓글·반응 및 역할별 권한 관리 기능을 구현했습니다.</p>
-      <p><a href="https://github.com/zuzusnasna/miniproject">Repository →</a></p>
-    </td>
-  </tr>
 </table>
 
 ---
