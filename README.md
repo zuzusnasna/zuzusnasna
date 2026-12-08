@@ -111,6 +111,7 @@
         <li>RunPod 추론 서버 켜기·끄기 자동화, 증거 사진 보관과 자동 파기</li>
       </ul>
       <p>
+        <a href="https://github.com/zuzusnasna/.github/blob/main/profile/README.md">README →</a> ·
         <a href="https://github.com/zuzusnasna/pAIr-docs">Docs →</a> ·
         <a href="https://github.com/zuzusnasna/pAIr-back">Backend →</a> ·
         <a href="https://github.com/zuzusnasna/pAIr-front">Frontend →</a> ·
