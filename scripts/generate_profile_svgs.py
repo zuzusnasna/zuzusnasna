@@ -75,18 +75,19 @@ STACK = [
      "Spring MVC · Spring Data JPA · MyBatis · JDBC · OAuth 2.0 · JWT · WebSocket · STOMP"),
     ("DATABASE", [("mysql", "MySQL"), ("postgresql", "PostgreSQL"), ("oracle", "Oracle"), ("redis", "Redis")], None),
     ("FRONTEND", [("react", "React"), ("typescript", "TypeScript"), ("javascript", "JavaScript"), ("vitejs", "Vite")], None),
-    ("DEPLOY & TEST", [("linux", "Linux"), ("docker", "Docker"), ("nginx", "Nginx"), ("githubactions", "Actions"),
-                       ("aws", "AWS"), ("k6", "k6"), ("junit", "JUnit 5"), ("playwright", "Playwright")], "RunPod"),
+    ("DEPLOY & OPS", [("linux", "Linux"), ("docker", "Docker"), ("nginx", "Nginx"), ("githubactions", "Actions"),
+                      ("aws", "AWS"), ("runpod", "RunPod")], None),
+    ("TEST", [("junit", "JUnit 5"), ("k6", "k6"), ("playwright", "Playwright")], None),
     ("ML & MOBILE", [("android", "Android"), ("kotlin", "Kotlin"), ("tensorflow", "TF Lite"), ("python", "Python"),
                      ("onnx", "ONNX"), ("mediapipe", "MediaPipe")], None),
 ]
 
 
 def icon_uri(key, theme):
-    path = ICONS / f"{key}-{theme}.svg"
-    if not path.exists():
-        path = ICONS / f"{key}.svg"
-    return "data:image/svg+xml;base64," + base64.b64encode(path.read_bytes()).decode("ascii")
+    candidates = [ICONS / f"{key}-{theme}.svg", ICONS / f"{key}.svg", ICONS / f"{key}.png"]
+    path = next(c for c in candidates if c.exists())
+    mime = "image/png" if path.suffix == ".png" else "image/svg+xml"
+    return f"data:{mime};base64," + base64.b64encode(path.read_bytes()).decode("ascii")
 
 
 def stack(c, theme):

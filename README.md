@@ -97,7 +97,7 @@ WebSocket 채팅 · 여러 서버 간 메시지 전달<br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
-  <img src="./assets/stack-light.svg" alt="Tech Stack: Java, Spring Boot, Spring Security, Kafka, Flyway, MySQL, PostgreSQL, Oracle, Redis, React, TypeScript, JavaScript, Vite, Linux, Docker, Nginx, GitHub Actions, AWS, k6, JUnit 5, Playwright, Android, Kotlin, TensorFlow Lite, Python, ONNX Runtime, MediaPipe" width="760" />
+  <img src="./assets/stack-light.svg" alt="Tech Stack: Java, Spring Boot, Spring Security, Kafka, Flyway, MySQL, PostgreSQL, Oracle, Redis, React, TypeScript, JavaScript, Vite, Linux, Docker, Nginx, GitHub Actions, AWS, RunPod, JUnit 5, k6, Playwright, Android, Kotlin, TensorFlow Lite, Python, ONNX Runtime, MediaPipe" width="760" />
 </picture>
 
 <br/>
