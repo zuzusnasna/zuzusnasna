@@ -23,7 +23,7 @@ AI 활용 역량 진단 서비스 · 4인 팀 · 실전 시험과 카메라 감�
 <sub><b>GPU 1장으로 20명 동시 감독 · 사진 47,994장 중 유실 0 · 경고 지연 p95 0.10초</b></sub><br/>
 <sub>Java 21 · Spring Boot · WebSocket · PostgreSQL · React · Python · RunPod</sub>
 
-[README](https://github.com/zuzusnasna/.github/blob/main/profile/README.md) · [Docs](https://github.com/zuzusnasna/pAIr-docs) · [Backend](https://github.com/zuzusnasna/pAIr-back) · [Frontend](https://github.com/zuzusnasna/pAIr-front) · [Vision](https://github.com/zuzusnasna/pAIr-vision)
+[README](https://github.com/KosAmigo) · [Docs](https://github.com/zuzusnasna/pAIr-docs) · [Backend](https://github.com/zuzusnasna/pAIr-back) · [Frontend](https://github.com/zuzusnasna/pAIr-front) · [Vision](https://github.com/zuzusnasna/pAIr-vision)
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" /><img src="./assets/divider-light.svg" alt="" width="240" /></picture>
 
