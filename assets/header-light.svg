@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-label="주상혁 · Java · Spring Boot 백엔드 개발자">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-label="주상혁 · Java · Spring Boot 백엔드 개발자">
 <style>
 .f{opacity:0;animation:rise .8s cubic-bezier(.2,.7,.2,1) forwards}
 @keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
@@ -10,18 +10,17 @@
 @keyframes dash{to{stroke-dashoffset:-16}}
 </style>
 <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Segoe UI',sans-serif">
-<text class="f" x="2" y="36" fill="#8a958a" font-family="'JetBrains Mono',Consolas,'SFMono-Regular',monospace" font-size="13" letter-spacing="3">JU SANGHYEOK</text>
-<text class="f" style="animation-delay:.12s" x="0" y="118" fill="#1c2520" font-size="68" font-weight="800" letter-spacing="-2">주상혁</text>
-<text class="f" style="animation-delay:.22s" x="4" y="160" fill="#4b574e" font-size="20" font-weight="500">Java · Spring Boot 백엔드 개발자</text>
-<path class="draw" d="M4 188 H444" stroke="#5b7a4f" stroke-width="2" fill="none"/>
-<path class="f" style="animation-delay:.5s" d="M770 120 H1110" stroke="#c9d6c0" stroke-width="2" fill="none"/>
-<path class="flow" d="M770 120 H1110" stroke="#5b7a4f" stroke-width="2" fill="none" opacity=".55"/>
-<circle r="3" fill="#5b7a4f"><animateMotion dur="3s" begin="0s" repeatCount="indefinite" path="M770 120 H1110"/></circle>
-<circle r="3" fill="#5b7a4f"><animateMotion dur="3s" begin="1s" repeatCount="indefinite" path="M770 120 H1110"/></circle>
-<circle r="3" fill="#5b7a4f"><animateMotion dur="3s" begin="2s" repeatCount="indefinite" path="M770 120 H1110"/></circle>
-<g class="f" style="animation-delay:0.60s"><circle cx="760" cy="120" r="7" fill="none" stroke="#5b7a4f" stroke-width="2"/><circle class="pulse" style="animation-delay:0.0s" cx="760" cy="120" r="3" fill="#5b7a4f"/><text x="760" y="154" text-anchor="middle" fill="#4b574e" font-family="'JetBrains Mono',Consolas,'SFMono-Regular',monospace" font-size="13">Client</text></g>
-<g class="f" style="animation-delay:0.75s"><circle cx="880" cy="120" r="7" fill="none" stroke="#5b7a4f" stroke-width="2"/><circle class="pulse" style="animation-delay:0.4s" cx="880" cy="120" r="3" fill="#5b7a4f"/><text x="880" y="154" text-anchor="middle" fill="#4b574e" font-family="'JetBrains Mono',Consolas,'SFMono-Regular',monospace" font-size="13">API</text></g>
-<g class="f" style="animation-delay:0.90s"><circle cx="1000" cy="120" r="7" fill="none" stroke="#5b7a4f" stroke-width="2"/><circle class="pulse" style="animation-delay:0.8s" cx="1000" cy="120" r="3" fill="#5b7a4f"/><text x="1000" y="154" text-anchor="middle" fill="#4b574e" font-family="'JetBrains Mono',Consolas,'SFMono-Regular',monospace" font-size="13">Redis</text></g>
-<g class="f" style="animation-delay:1.05s"><circle cx="1120" cy="120" r="7" fill="none" stroke="#5b7a4f" stroke-width="2"/><circle class="pulse" style="animation-delay:1.2s" cx="1120" cy="120" r="3" fill="#5b7a4f"/><text x="1120" y="154" text-anchor="middle" fill="#4b574e" font-family="'JetBrains Mono',Consolas,'SFMono-Regular',monospace" font-size="13">DB</text></g>
+<text class="f" x="600" y="34" text-anchor="middle" fill="#8a958a" font-family="'JetBrains Mono',Consolas,'SFMono-Regular',monospace" font-size="13" letter-spacing="3">JU SANGHYEOK</text>
+<text class="f" style="animation-delay:.12s" x="600" y="112" text-anchor="middle" fill="#1c2520" font-size="68" font-weight="800" letter-spacing="-2">주상혁</text>
+<text class="f" style="animation-delay:.22s" x="600" y="152" text-anchor="middle" fill="#4b574e" font-size="20" font-weight="500">Java · Spring Boot 백엔드 개발자</text>
+<path class="f" style="animation-delay:.5s" d="M430 214 H770" stroke="#c9d6c0" stroke-width="2" fill="none"/>
+<path class="flow" d="M430 214 H770" stroke="#5b7a4f" stroke-width="2" fill="none" opacity=".55"/>
+<circle r="3" fill="#5b7a4f"><animateMotion dur="3s" begin="0s" repeatCount="indefinite" path="M430 214 H770"/></circle>
+<circle r="3" fill="#5b7a4f"><animateMotion dur="3s" begin="1s" repeatCount="indefinite" path="M430 214 H770"/></circle>
+<circle r="3" fill="#5b7a4f"><animateMotion dur="3s" begin="2s" repeatCount="indefinite" path="M430 214 H770"/></circle>
+<g class="f" style="animation-delay:0.60s"><circle cx="420" cy="214" r="7" fill="none" stroke="#5b7a4f" stroke-width="2"/><circle class="pulse" style="animation-delay:0.0s" cx="420" cy="214" r="3" fill="#5b7a4f"/><text x="420" y="248" text-anchor="middle" fill="#4b574e" font-family="'JetBrains Mono',Consolas,'SFMono-Regular',monospace" font-size="13">Client</text></g>
+<g class="f" style="animation-delay:0.75s"><circle cx="540" cy="214" r="7" fill="none" stroke="#5b7a4f" stroke-width="2"/><circle class="pulse" style="animation-delay:0.4s" cx="540" cy="214" r="3" fill="#5b7a4f"/><text x="540" y="248" text-anchor="middle" fill="#4b574e" font-family="'JetBrains Mono',Consolas,'SFMono-Regular',monospace" font-size="13">API</text></g>
+<g class="f" style="animation-delay:0.90s"><circle cx="660" cy="214" r="7" fill="none" stroke="#5b7a4f" stroke-width="2"/><circle class="pulse" style="animation-delay:0.8s" cx="660" cy="214" r="3" fill="#5b7a4f"/><text x="660" y="248" text-anchor="middle" fill="#4b574e" font-family="'JetBrains Mono',Consolas,'SFMono-Regular',monospace" font-size="13">Redis</text></g>
+<g class="f" style="animation-delay:1.05s"><circle cx="780" cy="214" r="7" fill="none" stroke="#5b7a4f" stroke-width="2"/><circle class="pulse" style="animation-delay:1.2s" cx="780" cy="214" r="3" fill="#5b7a4f"/><text x="780" y="248" text-anchor="middle" fill="#4b574e" font-family="'JetBrains Mono',Consolas,'SFMono-Regular',monospace" font-size="13">DB</text></g>
 </g>
 </svg>
