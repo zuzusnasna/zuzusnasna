@@ -1,0 +1,23 @@
+name: Sync forks
+
+on:
+  schedule:
+    - cron: '0 0 * * *' # 매일 09:00 KST (UTC 00:00)
+  workflow_dispatch:
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Sync KosAmigo forks
+        env:
+          GH_TOKEN: ${{ secrets.FORK_SYNC_TOKEN }}
+        run: |
+          : "${GH_TOKEN:?FORK_SYNC_TOKEN secret is missing}"
+          failed=0
+          for repo in pAIr-docs pAIr-front pAIr-back pAIr-vision .github; do
+            echo "== $repo"
+            # shortcut: fast-forward only, a fork with its own commits is reported and left untouched
+            gh repo sync "zuzusnasna/$repo" || { echo "::warning::$repo sync failed (own commits or conflict)"; failed=1; }
+          done
+          exit $failed
