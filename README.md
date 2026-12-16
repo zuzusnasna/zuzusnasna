@@ -23,7 +23,9 @@ AI 활용 역량 진단 서비스 · 4인 팀 · 실전 시험과 카메라 감�
 <sub><b>GPU 1장으로 20명 동시 감독 · 사진 47,994장 중 유실 0 · 경고 지연 p95 0.10초</b></sub><br/>
 <sub>Java 21 · Spring Boot · WebSocket · PostgreSQL · React · Python · RunPod</sub>
 
-[README](https://github.com/KosAmigo) · [Docs](https://github.com/zuzusnasna/pAIr-docs) · [Backend](https://github.com/zuzusnasna/pAIr-back) · [Frontend](https://github.com/zuzusnasna/pAIr-front) · [Vision](https://github.com/zuzusnasna/pAIr-vision)
+<a href="https://github.com/zuzusnasna/pAIr-vision"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%82%B4%EA%B0%80%20%EB%A7%A1%EC%9D%80%20%EC%A0%80%EC%9E%A5%EC%86%8C-pAIr--vision-5b7a4f?style=for-the-badge" alt="내가 맡은 저장소: pAIr-vision" /></a>
+
+[README](https://github.com/KosAmigo) · [Docs](https://github.com/zuzusnasna/pAIr-docs) · [Backend](https://github.com/zuzusnasna/pAIr-back) · [Frontend](https://github.com/zuzusnasna/pAIr-front)
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" /><img src="./assets/divider-light.svg" alt="" width="240" /></picture>
 
@@ -35,7 +37,7 @@ AI 활용 역량 진단 서비스 · 4인 팀 · 실전 시험과 카메라 감�
 <sub><b>상영시간표 조회 JDBC 결과 행 146,400 → 7,200</b></sub><br/>
 <sub>Java 21 · Spring Boot · MySQL · Redis · React · k6</sub>
 
-[Repository](https://github.com/zuzusnasna/SmartTicketing)
+<a href="https://github.com/zuzusnasna/SmartTicketing"><img src="https://img.shields.io/badge/Repository-SmartTicketing-7d8a7f?style=for-the-badge" alt="Repository: SmartTicketing" /></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" /><img src="./assets/divider-light.svg" alt="" width="240" /></picture>
 
@@ -47,7 +49,7 @@ WebSocket 채팅 · 여러 서버 간 메시지 전달<br/>
 <sub><b>Redis Pub/Sub · Nginx와 Docker로 다중 인스턴스 구성</b></sub><br/>
 <sub>Java 21 · Spring Boot · STOMP · Redis · Docker · Nginx</sub>
 
-[Repository](https://github.com/zuzusnasna/RealTimeChat)
+<a href="https://github.com/zuzusnasna/RealTimeChat"><img src="https://img.shields.io/badge/Repository-RealTimeChat-7d8a7f?style=for-the-badge" alt="Repository: RealTimeChat" /></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" /><img src="./assets/divider-light.svg" alt="" width="240" /></picture>
 
@@ -59,7 +61,7 @@ WebSocket 채팅 · 여러 서버 간 메시지 전달<br/>
 <sub><b>지도 기반 출발지·장소 탐색 · 장소 후보 투표 · 정산</b></sub><br/>
 <sub>Spring Boot · Spring Security · OAuth2 · Redis · Oracle · React</sub>
 
-[Repository](https://github.com/zuzusnasna/Meet-Up)
+<a href="https://github.com/zuzusnasna/Meet-Up"><img src="https://img.shields.io/badge/Repository-Meet--Up-7d8a7f?style=for-the-badge" alt="Repository: Meet-Up" /></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" /><img src="./assets/divider-light.svg" alt="" width="240" /></picture>
 
@@ -71,7 +73,7 @@ WebSocket 채팅 · 여러 서버 간 메시지 전달<br/>
 <sub><b>장비 수정과 이력 저장을 한 트랜잭션으로 처리</b></sub><br/>
 <sub>Spring Boot · Spring Data JPA · Oracle · React</sub>
 
-[Repository](https://github.com/zuzusnasna/equipment-management)
+<a href="https://github.com/zuzusnasna/equipment-management"><img src="https://img.shields.io/badge/Repository-equipment--management-7d8a7f?style=for-the-badge" alt="Repository: equipment-management" /></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" /><img src="./assets/divider-light.svg" alt="" width="240" /></picture>
 
@@ -83,7 +85,7 @@ WebSocket 채팅 · 여러 서버 간 메시지 전달<br/>
 <sub><b>기기 안에서 공 검출 · GPU를 못 쓰면 CPU로 전환</b></sub><br/>
 <sub>Kotlin · Android · TensorFlow Lite</sub>
 
-[Repository](https://github.com/zuzusnasna/SwingFit)
+<a href="https://github.com/zuzusnasna/SwingFit"><img src="https://img.shields.io/badge/Repository-SwingFit-7d8a7f?style=for-the-badge" alt="Repository: SwingFit" /></a>
 
 <br/><br/>
 
