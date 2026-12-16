@@ -5,8 +5,6 @@
   <img src="./assets/header-light.svg" alt="주상혁 · Java · Spring Boot 백엔드 개발자" width="100%" />
 </picture>
 
-동시에 몰리는 요청을 어긋나지 않게 처리하는 일, 느린 곳을 직접 재서 고치는 일에 관심이 많습니다.
-
 [Portfolio](https://zuzusnasna.github.io/portfolio/) · [Blog](https://zuzusnasna.github.io/)
 
 <br/>
@@ -23,9 +21,9 @@ AI 활용 역량 진단 서비스 · 4인 팀 · 실전 시험과 카메라 감�
 <sub><b>GPU 1장으로 20명 동시 감독 · 사진 47,994장 중 유실 0 · 경고 지연 p95 0.10초</b></sub><br/>
 <sub>Java 21 · Spring Boot · WebSocket · PostgreSQL · React · Python · RunPod</sub>
 
-<a href="https://github.com/zuzusnasna/pAIr-vision"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%82%B4%EA%B0%80%20%EB%A7%A1%EC%9D%80%20%EC%A0%80%EC%9E%A5%EC%86%8C-pAIr--vision-5b7a4f?style=for-the-badge" alt="내가 맡은 저장소: pAIr-vision" /></a>
+<a href="https://github.com/zuzusnasna/pAIr-vision"><img src="https://img.shields.io/badge/Repository-pAIr--vision-5b7a4f?style=for-the-badge" alt="Repository: pAIr-vision" /></a>
 
-[README](https://github.com/KosAmigo) · [Docs](https://github.com/zuzusnasna/pAIr-docs) · [Backend](https://github.com/zuzusnasna/pAIr-back) · [Frontend](https://github.com/zuzusnasna/pAIr-front)
+<a href="https://github.com/KosAmigo"><img src="https://img.shields.io/badge/README-7d8a7f?style=flat" alt="README" /></a> <a href="https://github.com/zuzusnasna/pAIr-docs"><img src="https://img.shields.io/badge/Docs-7d8a7f?style=flat" alt="Docs" /></a> <a href="https://github.com/zuzusnasna/pAIr-back"><img src="https://img.shields.io/badge/Backend-7d8a7f?style=flat" alt="Backend" /></a> <a href="https://github.com/zuzusnasna/pAIr-front"><img src="https://img.shields.io/badge/Frontend-7d8a7f?style=flat" alt="Frontend" /></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" /><img src="./assets/divider-light.svg" alt="" width="240" /></picture>
 
