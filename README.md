@@ -13,7 +13,33 @@
 
 <br/>
 
-<sub>PROJECT 01</sub>
+<sub>PROJECT 01 · 진행 중</sub>
+
+### 장애 대응 · 복구 자동화
+
+Grafana 경보를 받아 장애를 기록하고, AI가 원인을 분석하고, 사람이 승인한 조치만 실행 · 3인 팀 · 진행 중<br/>
+<sub><b>AI는 제안만 하고 실행 권한은 백엔드가 판단 · 롤백은 Grafana 플러그인에서 승인</b></sub><br/>
+<sub>Java 21 · Spring Boot · PostgreSQL · React · TypeScript · Grafana Plugin · n8n · Docker Compose</sub>
+
+<a href="https://github.com/avg27"><img src="https://img.shields.io/badge/Organization-avg27-5b7a4f?style=for-the-badge" alt="Organization: avg27" /></a>
+
+<a href="https://github.com/avg27/backend"><img src="https://img.shields.io/badge/Backend-7d8a7f?style=flat" alt="Backend" /></a> <a href="https://github.com/avg27/frontend"><img src="https://img.shields.io/badge/Frontend-7d8a7f?style=flat" alt="Frontend" /></a> <a href="https://github.com/avg27/infra"><img src="https://img.shields.io/badge/Infra-7d8a7f?style=flat" alt="Infra" /></a> <a href="https://github.com/avg27/n8n-workflows"><img src="https://img.shields.io/badge/n8n-7d8a7f?style=flat" alt="n8n workflows" /></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" /><img src="./assets/divider-light.svg" alt="" width="240" /></picture>
+
+<sub>PROJECT 02</sub>
+
+### QuerySentinel
+
+쿼리·인덱스 성능 문제 진단 플랫폼 · 개인 프로젝트<br/>
+<sub><b>쿼리마다 EXPLAIN과 실행 시간을 저장해 변경 뒤 판정 · 수정안은 샌드박스에서 다시 재서 개선 폭 확인</b></sub><br/>
+<sub>Java 21 · Spring Boot · JPA · Flyway · MySQL 8.4 · React 19 · Docker Compose · Ollama(선택)</sub>
+
+<a href="https://github.com/zuzusnasna/QuerySentinel"><img src="https://img.shields.io/badge/Repository-QuerySentinel-5b7a4f?style=for-the-badge" alt="Repository: QuerySentinel" /></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" /><img src="./assets/divider-light.svg" alt="" width="240" /></picture>
+
+<sub>PROJECT 03</sub>
 
 ### pAIr
 
@@ -27,7 +53,7 @@ AI 활용 역량 진단 서비스 · 4인 팀 · 실전 시험과 카메라 감�
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" /><img src="./assets/divider-light.svg" alt="" width="240" /></picture>
 
-<sub>PROJECT 02</sub>
+<sub>PROJECT 04</sub>
 
 ### 내 컴퓨터 속 도시
 
@@ -39,7 +65,7 @@ AI 활용 역량 진단 서비스 · 4인 팀 · 실전 시험과 카메라 감�
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" /><img src="./assets/divider-light.svg" alt="" width="240" /></picture>
 
-<sub>PROJECT 03</sub>
+<sub>PROJECT 05</sub>
 
 ### SmartTicketing
 
@@ -51,7 +77,7 @@ AI 활용 역량 진단 서비스 · 4인 팀 · 실전 시험과 카메라 감�
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" /><img src="./assets/divider-light.svg" alt="" width="240" /></picture>
 
-<sub>PROJECT 04</sub>
+<sub>PROJECT 06</sub>
 
 ### SwingFit
 
